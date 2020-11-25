@@ -8,7 +8,7 @@ This documentation assumes you have a working knowledge of HOI4 Scripted GUIs. I
 
 HOI4, and especially its mods, often make use of [Progress Bars](https://hoi4.paradoxwikis.com/Graphical_asset_modding#progressbartype) in their GUIs. Most are familiar with the ability to customize the textures of the progress bar, or alter basic properties like its orientation. However, one field that is seldom considered is `effectFile`, which typically shows up as `effectFile = "gfx/FX/progress.lua"`. This indicates a [fragment shader](https://en.wikipedia.org/wiki/Shader#Pixel_shaders) file, which is responsible for determining the color of each pixel in the rendered progress bar. Your traditional progress bar simply checks the x position of a pixel and then based on the progress (`frame` property in your GUI file) chooses to take the base texture or the filled texture. However, modders can implement their own progress bar shaders with much more powerful effects.
 
-This repo contains several examples of the awesome things you can do with custom shaders. These shaders are written in [HLSL (click for reference)](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference), which is fairly accessible for those with some formal programming knowledge (C, Java etc.)
+This repo contains several examples of the exciting things you can do with custom shaders. These shaders are written in [HLSL (click for reference)](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference), which is fairly accessible for those with some formal programming knowledge (C, Java etc.)
 
 ## Technical Details
 
