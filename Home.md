@@ -4,6 +4,11 @@ This section will provide a bit of background for how these graphs work and what
 
 This documentation assumes you have a working knowledge of HOI4 Scripted GUIs. If not, I highly recommend the [Iron Workshop's tutorial](https://www.youtube.com/watch?v=QvJ4h3XCXO8) and the [Paradox Wiki page](https://hoi4.paradoxwikis.com/Scripted_GUI_modding).
 
+## Quick Links
+
+* [Radar Graph documentation](https://github.com/Flaxbeard/hoi4-scripted-graphs/wiki/Radar-Graph)
+* [Line Graph documentation](https://github.com/Flaxbeard/hoi4-scripted-graphs/wiki/Line-Graph)
+
 ## High-level Background
 
 HOI4, and especially its mods, often make use of [Progress Bars](https://hoi4.paradoxwikis.com/Graphical_asset_modding#progressbartype) in their GUIs. Most are familiar with the ability to customize the textures of the progress bar, or alter basic properties like its orientation. However, one field that is seldom considered is `effectFile`, which typically shows up as `effectFile = "gfx/FX/progress.lua"`. This indicates a [fragment shader](https://en.wikipedia.org/wiki/Shader#Pixel_shaders) file, which is responsible for determining the color of each pixel in the rendered progress bar. Your traditional progress bar simply checks the x position of a pixel and then based on the progress (`frame` property in your GUI file) chooses to take the base texture or the filled texture. However, modders can implement their own progress bar shaders with much more powerful effects.
