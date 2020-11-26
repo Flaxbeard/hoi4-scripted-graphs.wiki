@@ -14,7 +14,7 @@ Using the radar graph code from this repo, you can implement your own radar grap
 graphs, however the code is easy enough to modify to allow for more or fewer. Graphs can be any size or any color.
 
 ## Ingame Example
-![An example radar graph](https://i.imgur.com/sKTdZ4d.gif)
+![An example radar graph](https://i.imgur.com/09vnBCp.gif)
 
 Here you can see a radar graph in action, with randomized values.
 
@@ -130,7 +130,7 @@ add_to_variable = { MYMOD_radar_display_5 = MYMOD_radar_value_0 }	# Remember, th
 ## How the Radar Graph Works 
 Refer to the [introduction page](https://github.com/Flaxbeard/hoi4-scripted-graphs/wiki) for an overview of what shaderfiles are and some high level strategies that these graphs employ.
 
-![How the radar graph is drawn](https://i.imgur.com/mMIhL8z.png)
+![How the radar graph is drawn](https://i.imgur.com/ZAIjUiU.png)
 
 The radar graph itself is made up of a number of triangles equal to the number of vertices. Each triangle consists of two adjacent vertices and the origin, as can be seen in this picture.
 
