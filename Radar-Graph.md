@@ -138,4 +138,4 @@ Each of the shaderfiles is nearly identical but is tasked with drawing a differe
 
 The input passed to the shaderfile in the form of a frame is broken apart into the tens place digit and the ones place digit. For example, when `6` and `7` are concatenated to `67`, they are broken back into `6` and `7` by the shaderfile.
 
-The angle that the left and right vertices of the triangle this shaderfile is supposed to draw are fixed, but these numbers determine how far from the origin these vertices are. Once the three points are determined, a [well-known algorithm](https://blackpawn.com/texts/pointinpoly/) is used to check if the pixel being drawn falls in this triangle. If so, the point is shaded.
+The angle that the left and right vertices of the triangle this shaderfile is supposed to draw are fixed. The input numbers determine how far from the origin to position the two other vertices. Once the three points are determined, a [well-known algorithm](https://blackpawn.com/texts/pointinpoly/) is used to check if the pixel being drawn falls in this triangle. If so, the point is shaded.
