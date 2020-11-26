@@ -128,7 +128,14 @@ add_to_variable = { MYMOD_radar_display_5 = MYMOD_radar_value_0 }	# Remember, th
 ```
 
 ## How the Radar Graph Works 
+Refer to the [introduction page](https://github.com/Flaxbeard/hoi4-scripted-graphs/wiki) for an overview of what shaderfiles are and some high level strategies that these graphs employ.
 
+![How the radar graph is drawn](https://i.imgur.com/mMIhL8z.png)
 
+The radar graph itself is made up of a number of triangles equal to the number of vertices. Each triangle consists of two adjacent vertices and the origin, as can be seen in this picture.
 
+Each of the shaderfiles is nearly identical but is tasked with drawing a different triangle. Each shaderfile, `progressbartype`, and `iconType` is associated with one such triangle.
 
+The input passed to the shaderfile in the form of a frame is broken apart into the tens place digit and the ones place digit. For example, when `6` and `7` are concatenated to `67`, they are broken back into `6` and `7` by the shaderfile.
+
+The angle that the left and right vertices of the triangle this shaderfile is supposed to draw are fixed, but these numbers determine how far from the origin these vertices are. Once the three points are determined, a [well-known algorithm](https://blackpawn.com/texts/pointinpoly/) is used to check if the pixel being drawn falls in this triangle. If so, the point is shaded.
