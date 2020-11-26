@@ -106,7 +106,7 @@ For a clearer explanation, consider a radar graph with 5 vertices, and values `0
 
 The first progress bar should be passed `02`, the second `25`, the third `51`, the fourth `17`, and the fifth `70` (as it wraps around to the start).
 
-The most simple code to do this is as follows, though there are examples of more clever or clean methods in the sample repo.
+The most simple code to do this is as follows. More elegant methods involving arrays or loops are certainly possible.
 
 ```
 # Here, MYMOD_radar_value_x holds a value from 0-9
